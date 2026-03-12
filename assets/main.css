@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+      font-family: "Work Sans", sans-serif;
+}
+
+
+main {
+    height: 100vh;
+    width: 100%;
+    background-color: hsl(275, 100%, 97%);
+    position: relative;
+    color: hsl(292, 42%, 14%)
+}
+
+main::before {
+    content: "";
+    background: url(../assets/images/background-pattern-desktop.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 200px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+
+.box {
+    background-color: hsl(0, 100%, 100%);
+    width: 400px;
+    min-height: 400px;
+    left: 50%;
+    top: 35%;
+    padding: 25px;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.head {
+    display: flex;
+    align-items: center;
+}
+
+.head img {
+    width: 25px;
+    margin-right: 15px;
+}
+
+.head h2 {
+    font-weight: 700; 
+    font-size: 33px;   
+}
+
+.box .p2 {
+    display: flex;
+    align-items: center;
+}
+
+.box .p2 p {
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+
+
+.box .p2 img{
+    width: 20px;
+    margin-top: 23px;
+}
+
+
+.box .p3 {
+    font-size: 10px;
+    margin-top: 10px;
+    color: hsl(292, 16%, 49%);
+    font-weight: 400;
+    line-height: 15px;
+}
+
+.po-list {
+    margin-top: 20px;
+}
+.po-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px;
+    font-weight: 700;
+}
+
+.po-list li:not(:last-child){
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  
+}
+.po-list p {
+    font-size: 12px;
+}
+
+
+.po-list p:hover{
+    color: Purple;
+}
+.po-list img {
+    width: 18px;
+    height: 18px;
+}
